@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "rag-test-starter"
+version = "0.1.0"
+description = "Technical interview starter: naive chatbot to be refactored into a RAG-powered FastAPI service"
+authors = ["Candidate <candidate@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.0"
+uvicorn = { extras = ["standard"], version = "^0.29.0" }
+openai = "^1.30.0"
+python-dotenv = "^1.0.1"
+faiss-cpu = "^1.8.0"
+numpy = "^1.26.4"
+
+[tool.poetry.group.dev.dependencies]
+httpx = "^0.27.0"
+pytest = "^8.2.0"
+pytest-asyncio = "^0.23.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
